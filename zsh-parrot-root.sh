@@ -13,7 +13,8 @@ precmd () {
   fi
 }
 
-PROMPT=$'%F{red}┌─${STATUS}[%F{red}%n%f@'${LIGHT_BLUE}'%m%f%F{red}][%F{green}%~%f%F{red}]\n└──╼ %F{yellow}#%f '
+PROMPT='%F{red}┌─[%F{red}%n%f@%F{38;5;81}%m%f%F{red}][%F{green}%~%f%F{red}]%f
+%F{red}└──╼ %F{yellow}#%f '
 
 HISTFILE=~/.zsh_history
 HISTSIZE=1000
