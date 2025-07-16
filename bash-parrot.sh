@@ -138,3 +138,6 @@ if ! shopt -oq posix; then
     . /etc/bash_completion
   fi
 fi
+
+# Garante acesso a ferramentas administrativas mesmo como usuário comum
+export PATH=$PATH:/usr/sbin
