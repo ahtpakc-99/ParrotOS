@@ -1,0 +1,12 @@
+stages:
+  - mirror
+mirror_to_github:
+  stage: mirror
+  only:
+    - main
+  script:
+    - git config --global user.email "leotito201@outlook.com"
+    - git config --global user.name "Leonardo Tito"
+    - git clone --mirror "https://x-access-token:${GITHUB_TOKEN}@github.com/ahtpakc-99/ParrotOS.git" temp_repo || echo "Repo vazio, iniciando repo do zero"
+    - cd temp_repo || (mkdir temp_repo && cd temp_repo && git init --bare && git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/ahtpakc-99/ParrotOS.git")
+    - git push --mirror "https://x-access-token:${GITHUB_TOKEN}@github.com/ahtpakc-99/ParrotOS.git"
