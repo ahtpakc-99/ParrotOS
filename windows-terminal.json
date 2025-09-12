@@ -28,7 +28,10 @@
   ],
   "copyFormatting": "none",
   "copyOnSelect": false,
+
+  // 👉 Aqui garantimos que o Parrot é o padrão
   "defaultProfile": "{90d19b32-70c1-51d4-8529-f9f1491d4a48}",
+
   "keybindings": [
     {
       "id": "User.copy.644BA8F2",
@@ -78,6 +81,7 @@
         "hidden": false,
         "name": "Parrot",
         "source": "Microsoft.WSL",
+        "commandline": "wsl -d Parrot",   // 🔥 garante que chama seu Parrot no WSL
         "colorScheme": "Parrot",
         "cursorShape": "filledBox",
         "fontFace": "Cascadia Code PL",
